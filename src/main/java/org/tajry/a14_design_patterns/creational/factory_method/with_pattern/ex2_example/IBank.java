@@ -1,0 +1,7 @@
+package org.tajry.a14_design_patterns.creational.factory_method.with_pattern.ex2_example;
+
+public interface IBank {
+
+    void withdrew();
+
+}
